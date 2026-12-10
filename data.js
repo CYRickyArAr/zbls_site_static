@@ -1066,6 +1066,14 @@ window.ZBLS_DATA = {
               "notes": "ZBLS 4-5",
               "lines": [
                 {
+                  "alg": "R U2 R' U' R' F R F'",
+                  "marks": [
+                    "耿",
+                    "杜",
+                    "昆"
+                  ]
+                },
+                {
                   "alg": "y U' L' U2 L F' L F L'",
                   "marks": [
                     "耿"
@@ -1075,13 +1083,6 @@ window.ZBLS_DATA = {
                   "alg": "U r' R U' R U M' R'",
                   "marks": [
                     "Tymon"
-                  ]
-                },
-                {
-                  "alg": "R U2 R' U' R' F R F'",
-                  "marks": [
-                    "杜",
-                    "昆"
                   ]
                 }
               ]
@@ -1271,6 +1272,7 @@ window.ZBLS_DATA = {
                 {
                   "alg": "y U' F U R U' R' U F'",
                   "marks": [
+                    "耿",
                     "连",
                     "昆"
                   ]
@@ -1954,15 +1956,16 @@ window.ZBLS_DATA = {
               "notes": "ZBLS 8-5",
               "lines": [
                 {
-                  "alg": "U2 F R' F' D' R U2 R' D R",
+                  "alg": "r' U2 R2 U R2 U r",
                   "marks": [
-                    "杜"
+                    "耿",
+                    "连"
                   ]
                 },
                 {
-                  "alg": "r' U2 R2 U R2 U r",
+                  "alg": "U2 F R' F' D' R U2 R' D R",
                   "marks": [
-                    "连"
+                    "杜"
                   ]
                 }
               ]
@@ -2432,6 +2435,7 @@ window.ZBLS_DATA = {
                 {
                   "alg": "y U' R' F' r U R r2 F r",
                   "marks": [
+                    "耿",
                     "Tymon",
                     "连"
                   ]
@@ -3175,6 +3179,12 @@ window.ZBLS_DATA = {
               "notes": "ZBLS 14-2",
               "lines": [
                 {
+                  "alg": "U2 r U R' U R U2 r' U R U' R'",
+                  "marks": [
+                    "耿"
+                  ]
+                },
+                {
                   "alg": "U2 F R' F' R U R U' R' U R U R'",
                   "marks": [
                     "杜",
@@ -3239,6 +3249,7 @@ window.ZBLS_DATA = {
                 {
                   "alg": "U2 R U R' U R U2 R2 F R F'",
                   "marks": [
+                    "耿",
                     "Tymon",
                     "连"
                   ]
@@ -3807,6 +3818,12 @@ window.ZBLS_DATA = {
               "notes": "ZBLS 16-8",
               "lines": [
                 {
+                  "alg": "r U r' U r U2 r' U' r U' r'",
+                  "marks": [
+                    "耿"
+                  ]
+                },
+                {
                   "alg": "y L' U' L U2 L' U L U' L' U L",
                   "marks": [
                     "耿",
@@ -3815,7 +3832,7 @@ window.ZBLS_DATA = {
                   ]
                 },
                 {
-                  "alg": "r U r' U r U2 r' U' r U' r'",
+                  "alg": "y' R' U' R U2 R' U R U' R' U R",
                   "marks": [
                     "耿"
                   ]
@@ -4102,6 +4119,12 @@ window.ZBLS_DATA = {
               "lines": [
                 {
                   "alg": "U' F' L' U' L U L' U' L U2 F",
+                  "marks": [
+                    "耿"
+                  ]
+                },
+                {
+                  "alg": "y L' U L U F' L F L' U2 L' U L",
                   "marks": [
                     "耿"
                   ]
@@ -4441,17 +4464,18 @@ window.ZBLS_DATA = {
               "notes": "ZBLS 19-7",
               "lines": [
                 {
+                  "alg": "U R U2 R' U F' L' U' L F",
+                  "marks": [
+                    "耿",
+                    "连",
+                    "昆"
+                  ]
+                },
+                {
                   "alg": "y U' F U R U R' U' R U2 R' F'",
                   "marks": [
                     "耿",
                     "连"
-                  ]
-                },
-                {
-                  "alg": "U R U2 R' U F' L' U' L F",
-                  "marks": [
-                    "连",
-                    "昆"
                   ]
                 }
               ]
@@ -4465,6 +4489,7 @@ window.ZBLS_DATA = {
                 {
                   "alg": "U R U2 R' U R U' R'",
                   "marks": [
+                    "耿",
                     "Tymon",
                     "杜",
                     "连"
@@ -5276,15 +5301,16 @@ window.ZBLS_DATA = {
                   ]
                 },
                 {
-                  "alg": "U2 R U R' U' R U' R' U R' F R F'",
+                  "alg": "y L' U L U' R' F r U' r' F' R",
                   "marks": [
-                    "杜"
+                    "耿",
+                    "连"
                   ]
                 },
                 {
-                  "alg": "y L' U L U' R' F r U' r' F' R",
+                  "alg": "U2 R U R' U' R U' R' U R' F R F'",
                   "marks": [
-                    "连"
+                    "杜"
                   ]
                 }
               ]
@@ -6131,6 +6157,12 @@ window.ZBLS_DATA = {
                   ]
                 },
                 {
+                  "alg": "y F' U' L' U L2 F L2 U' L",
+                  "marks": [
+                    "耿"
+                  ]
+                },
+                {
                   "alg": "R U' R2 F R2 U R' U' F'",
                   "marks": [
                     "Tymon",
@@ -6898,6 +6930,7 @@ window.ZBLS_DATA = {
                 {
                   "alg": "U' R' F R F' U' R' F R F'",
                   "marks": [
+                    "耿",
                     "杜",
                     "连"
                   ]
@@ -8043,6 +8076,12 @@ window.ZBLS_DATA = {
                 },
                 {
                   "alg": "y U2 L' U L U F U R U R' U' F'",
+                  "marks": [
+                    "耿"
+                  ]
+                },
+                {
+                  "alg": "y L' U' L U' F U' R U2 R' F'",
                   "marks": [
                     "耿"
                   ]
