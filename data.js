@@ -1905,6 +1905,7 @@ window.ZBLS_DATA = {
                 {
                   "alg": "y U L' U2 L U' L F' L' F",
                   "marks": [
+                    "耿",
                     "Tymon",
                     "杜"
                   ]
@@ -3186,16 +3187,17 @@ window.ZBLS_DATA = {
                   ]
                 },
                 {
+                  "alg": "y U2 F R U' R' U R U2 R' F'",
+                  "marks": [
+                    "耿",
+                    "连"
+                  ]
+                },
+                {
                   "alg": "U2 F R' F' R U R U' R' U R U R'",
                   "marks": [
                     "杜",
                     "藩"
-                  ]
-                },
-                {
-                  "alg": "y U2 F R U' R' U R U2 R' F'",
-                  "marks": [
-                    "连"
                   ]
                 }
               ]
@@ -7688,6 +7690,12 @@ window.ZBLS_DATA = {
                   "marks": [
                     "耿",
                     "昆"
+                  ]
+                },
+                {
+                  "alg": "y U F U2 R U2 R' F'",
+                  "marks": [
+                    "耿"
                   ]
                 },
                 {
